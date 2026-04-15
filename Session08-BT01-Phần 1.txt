@@ -1,0 +1,4 @@
+Session08-BT01-Phần1
+- Đoạn code trên lại gây ra 2 lỗi: (1) Lọt khoảng trắng vào Database và (2) Không chặn được request từ Postman gây lỗi 500 tại vì:
+	+ Dùng @NotNull thay vì @NotBlank cho nên khi nhập khoảng trắng thì hệ thống vẫn nhận
+	+ Thiếu @Valid nên Bean Validation không được kích hoạt
